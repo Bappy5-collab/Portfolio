@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#193b2d"/>
+      <stop offset="1" stop-color="#081b14"/>
+    </linearGradient>
+    <linearGradient id="field" x2="1" y2="1">
+      <stop stop-color="#c6e879"/>
+      <stop offset="1" stop-color="#4e8755"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#91b39a" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="map"><rect x="510" y="112" width="410" height="352" rx="18"/></clipPath>
+    <clipPath id="plot"><path d="M584 284L711 172 858 242 752 384 618 360Z"/></clipPath>
+  </defs>
+  <rect width="960" height="540" fill="url(#background)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <rect x="32" y="25" width="896" height="58" rx="16" fill="#133326" stroke="#355342"/>
+  <g transform="translate(52 40)" fill="#c9ed80">
+    <path d="M10 0h7L5 22H0zM22 0h7L17 22h-7zM34 0h6L28 22h-7z"/>
+  </g>
+  <text x="105" y="64" fill="#f5f5e9" font-family="Georgia,serif" font-size="30" font-weight="bold">Astrapon</text>
+  <rect x="775" y="38" width="132" height="33" rx="16" fill="#c9ed80"/>
+  <text x="841" y="60" text-anchor="middle" fill="#183120" font-family="Arial,sans-serif" font-size="15" font-weight="bold">Get started</text>
+  <rect x="40" y="122" width="263" height="30" rx="15" fill="#234737" stroke="#41604b"/>
+  <circle cx="57" cy="137" r="5" fill="#c9ed80"/>
+  <text x="70" y="142" fill="#dcebcf" font-family="Arial,sans-serif" font-size="13">Crop rotation decision support</text>
+  <g fill="#f5f5e9" font-family="Georgia,serif" font-weight="bold" font-size="42">
+    <text x="40" y="209">Test a new rotation</text>
+    <text x="40" y="260">on your own field</text>
+    <text x="40" y="311">before you plant it.</text>
+  </g>
+  <g fill="#b6cbb9" font-family="Arial,sans-serif" font-size="18">
+    <text x="41" y="359">Compare crop rotations using weather,</text>
+    <text x="41" y="385">soil and water data for your field.</text>
+  </g>
+  <rect x="40" y="415" width="166" height="42" rx="10" fill="#c9ed80"/>
+  <text x="123" y="442" text-anchor="middle" fill="#183120" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Explore field →</text>
+  <g clip-path="url(#map)">
+    <rect x="510" y="112" width="410" height="352" fill="#213e31"/>
+    <g fill="none" stroke="#63806a" stroke-width="2" opacity=".55">
+      <path d="M480 188Q592 115 667 143T830 123T957 143"/>
+      <path d="M477 204Q586 135 661 162T827 141T958 162"/>
+      <path d="M475 224Q581 153 654 178T825 160T958 181"/>
+      <path d="M475 248Q567 172 645 200T824 181T958 202"/>
+      <path d="M474 280Q565 197 634 223T821 203T958 229"/>
+      <path d="M475 310Q563 226 623 249T819 224T958 256"/>
+      <path d="M480 345Q565 254 615 278T822 250T959 283"/>
+      <path d="M479 382Q564 287 614 306T825 280T960 313"/>
+      <path d="M479 415Q568 316 618 334T826 308T960 346"/>
+      <path d="M480 449Q565 351 626 360T829 337T960 379"/>
+      <path d="M480 483Q568 379 638 390T837 365T960 414"/>
+    </g>
+    <path d="M584 284L711 172 858 242 752 384 618 360Z" fill="url(#field)" stroke="#dbf4a4" stroke-width="3"/>
+    <g clip-path="url(#plot)" stroke="#244f34" stroke-width="3" opacity=".45">
+      <path d="M555 254l224 159M562 243l224 159M569 232l224 159M576 221l224 159M583 210l224 159M590 199l224 159M597 188l224 159M604 177l224 159M611 166l224 159M618 155l224 159M625 144l224 159M632 133l224 159M639 122l224 159M646 111l224 159M653 100l224 159"/>
+    </g>
+    <g fill="#e6f9bb" stroke="#31553b" stroke-width="2">
+      <circle cx="584" cy="284" r="5"/><circle cx="711" cy="172" r="5"/>
+      <circle cx="858" cy="242" r="5"/><circle cx="752" cy="384" r="5"/>
+      <circle cx="618" cy="360" r="5"/>
+    </g>
+    <rect x="526" y="412" width="163" height="35" rx="9" fill="#10291e" stroke="#52715a"/>
+    <text x="608" y="434" text-anchor="middle" fill="#dbeacb" font-family="Arial,sans-serif" font-size="14">Field boundary</text>
+  </g>
+  <rect x="510" y="112" width="410" height="352" rx="18" fill="none" stroke="#54735c"/>
+  <text x="40" y="509" fill="#8fac97" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">AGRICULTURE  /  DECISION SUPPORT</text>
+</svg>

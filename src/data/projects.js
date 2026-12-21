@@ -1,3 +1,6 @@
+import astraponImage from "../assets/images/project-astrapon.svg";
+import axzuraImage from "../assets/images/project-axzura.avif";
+
 export const projects = [
   {
     id: 12,
@@ -11,6 +14,26 @@ export const projects = [
     // TODO: paste the GitHub URL once the repo is public (an empty string hides the Code button)
     codeLink: "",
     techStack: ["Next.js 14", "TypeScript", "Material UI", "Supabase (Postgres + Auth + Realtime)", "Prisma", "Python", "FastAPI", "ASE", "pymatgen", "Quantum ESPRESSO", "Three.js / React Three Fiber", "BullMQ", "Redis", "Claude API", "Stripe", "Turborepo", "Docker"],
+  },
+  {
+    id: 14,
+    title: "Axzura",
+    category: "AI / Business SaaS",
+    description: "An AI office manager for small teams that brings documents, clients, invoices, tasks and presentations into one workspace, with a chat and voice assistant.",
+    image: axzuraImage,
+    liveLink: "https://axzura.io/",
+    codeLink: "",
+    techStack: ["AI", "SaaS", "Voice Assistant", "CRM"],
+  },
+  {
+    id: 13,
+    title: "Astrapon",
+    category: "Agriculture / Decision Support",
+    description: "A crop rotation decision-support web app that compares rotation options using historical weather, soil and water data, with 3D season replay and irrigation planning.",
+    image: astraponImage,
+    liveLink: "https://astrapon.vercel.app/",
+    codeLink: "",
+    techStack: ["GIS", "Data Visualization", "3D Visualization", "NASA POWER"],
   },
   {
     id: 9,
